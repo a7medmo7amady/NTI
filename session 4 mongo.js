@@ -29,7 +29,7 @@ db.Faculty.findOne({ FacultyID: student.FacultyID });
 db.Student.aggregate([
   {
     $lookup: {
-      from: "Faculty",
+      from: "Faculty",    
       localField: "Faculty.$id",
       foreignField: "_id",
       as: "FacultyDetails"
